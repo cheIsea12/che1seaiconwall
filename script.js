@@ -64,9 +64,9 @@ const UNUSED_BADGES = [
   },
   {
     "file": "assets/unused/nonused-010.png",
-    "game": "RetroAchievements game #11890",
-    "console": "Unused badge",
-    "url": "https://retroachievements.org/game/11890",
+    "game": "Madden NFL 17",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/42013",
     "identified": true
   },
   {
