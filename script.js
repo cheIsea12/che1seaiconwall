@@ -36,30 +36,30 @@ const UNUSED_BADGES = [
   },
   {
     "file": "assets/unused/nonused-006.png",
-    "game": "FIFA 18 - World Cup 2018[Subset]",
+    "game": "FIFA 18 - World Cup 2018 [Subset]",
     "console": "PlayStation 3",
     "url": "https://retroachievements.org/game/43157",
     "identified": true
   },
   {
     "file": "assets/unused/nonused-007.png",
-    "game": "Eien no Filena",
-    "console": "SNES/Super Famicom",
-    "url": "https://retroachievements.org/game/2836",
+    "game": "FIFA 19",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/43158",
     "identified": true
   },
   {
     "file": "assets/unused/nonused-008.png",
-    "game": "Eien no Filena",
-    "console": "SNES/Super Famicom",
-    "url": "https://retroachievements.org/game/2836",
+    "game": "Final Fantasy: XIII",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/41347",
     "identified": true
   },
   {
     "file": "assets/unused/nonused-009.png",
-    "game": "RetroAchievements game #11890",
-    "console": "Unused badge",
-    "url": "https://retroachievements.org/game/11890",
+    "game": "Final Fantasy: XIII-2",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/41409",
     "identified": true
   },
   {
