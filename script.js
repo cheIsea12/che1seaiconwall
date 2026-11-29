@@ -1,30 +1,30 @@
 const UNUSED_BADGES = [
   {
     "file": "assets/unused/nonused-001.png",
-    "game": "RetroAchievements game #5949",
-    "console": "Unused badge",
-    "url": "https://retroachievements.org/game/5949",
+    "game": "FIFA 17",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/43156",
     "identified": true
   },
   {
     "file": "assets/unused/nonused-002.png",
-    "game": "Magna Braban: Henreki no Yuusha",
-    "console": "SNES/Super Famicom",
-    "url": "https://retroachievements.org/game/3210",
+    "game": "FIFA 17",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/43156",
     "identified": true
   },
   {
     "file": "assets/unused/nonused-003.png",
-    "game": "Magical Quest 2 Starring Mickey & Minnie",
-    "console": "Game Boy Advance",
-    "url": "https://retroachievements.org/game/8378",
+    "game": "FIFA 17",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/43156",
     "identified": true
   },
   {
     "file": "assets/unused/nonused-004.png",
-    "game": "Magical Quest 2 Starring Mickey & Minnie",
-    "console": "Game Boy Advance",
-    "url": "https://retroachievements.org/game/8378",
+    "game": "FIFA 17",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/43156",
     "identified": true
   },
   {
