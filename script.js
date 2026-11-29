@@ -29,16 +29,16 @@ const UNUSED_BADGES = [
   },
   {
     "file": "assets/unused/nonused-005.png",
-    "game": "Ys: Ancient Ys Vanished",
-    "console": "NES/Famicom",
-    "url": "https://retroachievements.org/game/4705",
+    "game": "FIFA 18",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/43157",
     "identified": true
   },
   {
     "file": "assets/unused/nonused-006.png",
-    "game": "Eien no Filena",
-    "console": "SNES/Super Famicom",
-    "url": "https://retroachievements.org/game/2836",
+    "game": "FIFA 18 - World Cup 2018 [Subset]",
+    "console": "PlayStation 3",
+    "url": "https://retroachievements.org/game/43157",
     "identified": true
   },
   {
