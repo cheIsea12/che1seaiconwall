@@ -36,7 +36,7 @@ const UNUSED_BADGES = [
   },
   {
     "file": "assets/unused/nonused-006.png",
-    "game": "FIFA 18 - World Cup 2018 [Subset]",
+    "game": "FIFA 18 - World Cup 2018[Subset]",
     "console": "PlayStation 3",
     "url": "https://retroachievements.org/game/43157",
     "identified": true
