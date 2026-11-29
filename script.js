@@ -50,14 +50,14 @@ const UNUSED_BADGES = [
   },
   {
     "file": "assets/unused/nonused-008.png",
-    "game": "Final Fantasy: XIII",
+    "game": "Final Fantasy: XIII-2",
     "console": "PlayStation 3",
     "url": "https://retroachievements.org/game/41347",
     "identified": true
   },
   {
     "file": "assets/unused/nonused-009.png",
-    "game": "Final Fantasy: XIII-2",
+    "game": "Final Fantasy: XIII",
     "console": "PlayStation 3",
     "url": "https://retroachievements.org/game/41409",
     "identified": true
